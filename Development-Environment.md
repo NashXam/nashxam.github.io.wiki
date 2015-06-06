@@ -1,5 +1,3 @@
-#Development Environment
-
 Setting up a Xamarin Development Environment is straight-forward. You can choose to do your mobile development on Mac OS X or Windows. 
 
 The available device platforms will change depending on your IDE and development Operating System (OS) preference.

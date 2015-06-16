@@ -1,3 +1,5 @@
+We encourage everyone to join in on code projects when they can. Sharing your progress with the group is a great way to learn and to help others learn. 
+
 ##Get The Code
 
 Joining in on one of the NashXam code projects is easy:
@@ -7,8 +9,11 @@ Joining in on one of the NashXam code projects is easy:
 3. In the root directory of the cloned repository, add a folder with your GitHub username
 4. Place all of your code into your username folder
 
-###When you're ready to push your changes back to NashXam
-Commit and push your changes to **your fork** of the repository
+##Share Your Progress
 
-In GitHub, submit a pull request to NashXam for your repository changes
-A NashXam administrator will merge your code into the NashXam repository
+When you're ready to push your changes back to NashXam:
+
+1. Commit and push your changes to **your fork** of the project repository.
+2. On github.com, submit a pull request to NashXam/_{project-repository-name}_ for your repository changes.
+
+A NashXam administrator will merge your code into the NashXam project repository.

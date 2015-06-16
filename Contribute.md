@@ -5,7 +5,14 @@ We encourage everyone to join in on code projects when they can. Sharing your pr
 Joining in on one of the NashXam code projects is easy:
 
 1. Fork the repository into your GitHub account
+   * From the project repository page, click the **Fork** button in the upper right hand of the screen
+   * Select your account
+   * GitHub will Fork/Copy the repository to your account
 2. Clone your fork of the repository to your computer
+   * After forking, you will arrive on the project repository page in your account
+   * Copy the clone URL from the bottom right of the screen
+   * Open a command prompt. Navigate to the directory that you would like to clone your repository into
+   * Enter `git clone {repository-clone-URL}`
 3. In the root directory of the cloned repository, add a folder with your GitHub username
 4. Place all of your code into your username folder
 

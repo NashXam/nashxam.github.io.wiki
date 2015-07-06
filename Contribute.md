@@ -1,5 +1,8 @@
 We encourage everyone to join in on code projects when they can. Sharing your progress with the group is a great way to learn and to help others learn. 
 
+1. [Get The Code](https://github.com/NashXam/nashxam.github.io/wiki/Contribute#get-the-code)
+2. [Share Your Progress](https://github.com/NashXam/nashxam.github.io/wiki/Contribute#share-your-progress)
+
 ##Get The Code
 
 If you're a Git or GitHub veteran, joining in on one of the NashXam code projects is easy, but if you're new to Git and GitHub, here are some instructions to get you pointed in the right direction. Feel free to ask anyone in the group for help if you find yourself stuck or unclear how to move forward.

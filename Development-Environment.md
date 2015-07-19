@@ -29,4 +29,14 @@ Installation Requirements:
   - [Visual Studio 2013](https://www.visualstudio.com/en-us/news/vs2013-community-vs.aspx) or [Visual Studio 2015](https://www.visualstudio.com/en-us/news/vs2015-vs.aspx).
   - (Optional) Connected [Mac Build Host](http://developer.xamarin.com/guides/ios/getting_started/installation/windows/#Connecting_to_the_Mac_Build_Host). _Required for iOS development._
 
+###Test the Emulator
+Let's make sure that the emulator works.
+
+1. Launch **Xamarin Android Player** (or equivalent)
+2. Can you start an emulator? Which are available?
+   - Download a new device with **Android 5.1.0 API 21** or greater
+3. Update Android SDK if necessary
+   1. Configure the **Android SDK** Tools and Platform APIs
+   		- [Windows](http://developer.xamarin.com/guides/android/getting_started/installation/windows/manual_installation/#Install_Android_SDK) - _Steps 4-6_
+   		- [Mac](http://developer.xamarin.com/guides/android/getting_started/installation/mac/manual_installation/#Install_Android_SDK) - _Steps 4-6_
 _<small>Documentation inspired by university.xamarin.com.</small>_
